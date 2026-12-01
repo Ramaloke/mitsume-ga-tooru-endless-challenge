@@ -1,0 +1,8 @@
+# Never commit game files (ROMs, patched ROMs, archives)
+*.nes
+*.fds
+*.unh
+*.zip
+*.7z
+# The .bps patch is attached to a GitHub release, not committed
+*.bps
