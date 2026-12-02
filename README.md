@@ -23,6 +23,8 @@ Get the patch (`.bps`) from the [latest release](../../releases/latest). There a
 ## RGG-LAND edition
 The same game, made for the RGG-Land event: "FOR RGG-LAND" on the title screen and a still picture, easier on the eyes: the background does not scroll, the truck does not shake, no poles pass by. Its patches have "(RGG-LAND edition)" in the name and are chosen by your ROM file in the same way (table below).
 
+![RGG-LAND edition title screen](screenshots/title_rgg.png)
+
 ## Applying the patch
 1. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in a browser (or use [Flips](https://github.com/Alcaro/Flips) or any other BPS patcher).
 2. Choose your ROM file and the matching `.bps` patch (table below), then apply.
@@ -63,7 +65,9 @@ The original game belongs to its rights holders. This project is not affiliated 
 - Ваш результат - счет на экране Game Over.
 
 ### RGG-LAND edition
-Та же игра, сделанная для события RGG-Land: надпись "FOR RGG-LAND" на начальном экране и неподвижная картинка, чтобы не уставали глаза: фон не едет, грузовик не трясется, столбы не проезжают. В названии ее патчей есть "(RGG-LAND edition)"; патч выбирается по файлу ROM так же (таблица выше).
+Та же игра, сделанная для события RGG-Land: надпись "FOR RGG-LAND" на начальном экране и неподвижная картинка, чтобы не уставали глаза: фон не едет, грузовик не трясется, столбы не проезжают. В названии патчей есть "(RGG-LAND edition)"; патч выбирается по файлу ROM так же (таблица выше).
+
+![RGG-LAND edition](screenshots/title_rgg.png)
 
 ### Как пропатчить
 1. Откройте в браузере [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (или используйте [Flips](https://github.com/Alcaro/Flips) либо другой BPS-патчер).
