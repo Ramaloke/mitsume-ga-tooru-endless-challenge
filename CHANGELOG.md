@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1 (2026-12-03)
+- New: RGG-LAND edition patches, made for the RGG-Land event: "FOR RGG-LAND" on the title screen and a still picture, easier on the eyes (the background does not scroll, the truck does not shake, no poles pass by).
+- Fix: in the last wave a third Easter Island head could come half a second before the first minute was over.
+
 ## 1.0 (2026-12-01)
 First public release.
 - The first level's truck ride never ends; one life; score as many points as you can.
