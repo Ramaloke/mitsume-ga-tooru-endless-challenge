@@ -2,7 +2,7 @@
 
 A hack of the Japanese NES game *Mitsume ga Tooru* (1992). The truck ride from the first level never ends. You have one life. Score as many points as you can.
 
-By Ramaloke (Dragon). Version 1.1. [Русская версия ниже.](#русский)
+By Ramaloke (Dragon). Version 1.2. [Русская версия ниже.](#русский)
 
 | Title screen | On the truck | Game Over |
 |---|---|---|
@@ -12,7 +12,7 @@ By Ramaloke (Dragon). Version 1.1. [Русская версия ниже.](#ру
 Get the patch (`.bps`) from the [latest release](../../releases/latest). There are two patches for the two common dumps of the game; see [Applying the patch](#applying-the-patch) for which one you need. The [RGG-LAND edition](#rgg-land-edition) has its own two patches. This repository holds no game files: you need your own copy of the original game.
 
 ## Rules
-- Press Start on the title screen. EASY and NORMAL play the same.
+- Press Start on the title screen.
 - The run starts on the moving truck with 0 points and one life.
 - Enemies come in waves: dogs; then skeletons, bats and ghosts; then flying heads and skeletons; then dogs and Easter Island heads without end. A short break follows each wave once the screen is clear.
 - Defeated enemies drop coins. Shoot a coin several times to raise its value (10 to 60 points), then pick it up. Coins vanish after a few bounces.
@@ -50,13 +50,13 @@ The original game belongs to its rights holders. This project is not affiliated 
 ## Русский
 Хак японской игры для NES *Mitsume ga Tooru* (1992). Бесконечная поездка на грузовике из первого уровня, одна жизнь, бесконечные выстрелы и враги, которые пытаются прервать поездку трехглазика. Наберите как можно больше очков.
 
-Автор: Ramaloke (Dragon). Версия 1.1.
+Автор: Ramaloke (Dragon). Версия 1.2.
 
 ### Скачать
 Патч (`.bps`) - в [последнем релизе](../../releases/latest); какой из двух выбрать, сказано ниже. У RGG-LAND edition свои два патча. Файлов игры здесь нет: нужна собственная копия (.nes) оригинальной игры.
 
 ### Правила
-- Нажмите Start на начальном экране. EASY и NORMAL играются одинаково.
+- Нажмите Start на начальном экране.
 - Забег начинается на едущем грузовике: 0 очков и одна жизнь.
 - Враги идут волнами: собаки; потом скелеты, летучие мыши и призраки; потом летающие головы и скелеты; потом собаки и головы с острова Пасхи без конца. После каждой волны следует короткая передышка перед следующей волной.
 - Из побежденных врагов выпадают монетки. Выстрелите в монетку несколько раз, чтобы поднять ее номинал (от 10 до 60 очков), и затем подберите. Монетки исчезают через несколько отскоков.

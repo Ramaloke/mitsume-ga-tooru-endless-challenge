@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2 (2026-12-21)
+- The title screen no longer shows the EASY / NORMAL choice: it never mattered, and players kept asking which one to pick. Press Start to play.
+
 ## 1.1 (2026-12-03)
 - New: RGG-LAND edition patches, made for the RGG-Land event: "FOR RGG-LAND" on the title screen and a still picture, easier on the eyes (the background does not scroll, the truck does not shake, no poles pass by).
 - Fix: in the last wave a third Easter Island head could come half a second before the first minute was over.
